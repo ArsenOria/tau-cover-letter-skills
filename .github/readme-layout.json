@@ -1,0 +1,143 @@
+{
+  "brand": "Tau",
+  "brand_url": "https://get-tau.com",
+  "accent": "6d5dfb",
+  "logos": {
+    "light": "assets/brand/wordmark-light.svg",
+    "dark": "assets/brand/wordmark-dark.svg"
+  },
+  "connected": true,
+  "connection_url": "https://get-tau.com/pricing",
+  "license": "MIT",
+  "install_github": "Run these at the Claude Code prompt. The marketplace adds both skills under one plugin.",
+  "install_update": "Pull the latest commit (or re-download), then refresh the marketplace and rerun the quick start to confirm the output still matches the examples.",
+  "sponsor": "Tau maintains these MIT-licensed skills. You can support the project by starring it or reporting a reproducible example of a missed claim or job mismatch.",
+  "official_related": true,
+  "keyword": "Cover Letter",
+  "title": "Tau - Cover Letter Claude Skills",
+  "subscription": "Starter ($49/month) supports up to 5 applications a day and 100 a month. Pro ($99/month) supports up to 10 a day and 300 a month. Max ($199/month) supports up to 15 applications a day. You approve each application by default. Pro and Max offer optional Autopilot for matching LinkedIn Easy Apply roles within plan limits. The 5-day free trial requires a card and allows up to 5 applications a day.",
+  "marketplace": {
+    "name": "tau-cover-letter",
+    "plugin": "tau-cover-letter",
+    "version": "0.1.0",
+    "author": "Tau (Oria One Inc.)",
+    "description": "Draft cover letters from approved facts and audit claims against the evidence.",
+    "github_repo": "ArsenOria/tau-cover-letter-skills",
+    "published": true
+  },
+  "install_extracted": "Download or clone this repository. Add the repository root as a local marketplace, then install the plugin. See the [example inputs and installed runs](examples/README.md).",
+  "install_package": "For a client supporting individual skill uploads, zip one skill folder with this repository's LICENSE and NOTICE. Keep its SKILL.md, scripts and references together.",
+  "intro": "Draft a job-specific cover letter and check its factual claims using open-source Claude skills from",
+  "alt": "A local cover letter draft traces approved sentences to sources. The audit flags a changed count and an unsupported claim. Tau separately finds and submits approved LinkedIn Easy Apply applications.",
+  "capabilities": [
+    [
+      "Assemble a cover letter from approved candidate sentences and a job brief",
+      true,
+      true
+    ],
+    [
+      "Audit extracted cover letter claims against approved wording and the intended job",
+      true,
+      true
+    ],
+    [
+      "Find matching LinkedIn Easy Apply jobs using your resume",
+      false,
+      true
+    ],
+    [
+      "Submit approved Easy Apply applications from your LinkedIn account",
+      false,
+      true
+    ],
+    [
+      "Auto-submit matching LinkedIn Easy Apply applications (Pro and Max)",
+      false,
+      true
+    ]
+  ],
+  "summary": "Use the local skills to prepare or review a cover letter. Tau separately handles matching and eligible submissions in LinkedIn Easy Apply.",
+  "manual": "Name the target employer and role, choose one or two relevant examples and compare each claim with your approved facts. Check the employer instructions for whether and how to send a letter.",
+  "connection": "The local skills read supplied JSON and print Markdown. They have no API or MCP connection to Tau. The hosted Tau application workflow runs separately on your connected LinkedIn account.",
+  "overview": "A cover letter connects relevant candidate examples to a specific employer and role. Start with the posting and approved facts. Check the actual draft for changed claims before you submit it. [Harvard Mignone Center for Career Success](https://careerservices.fas.harvard.edu/resources/hes-create-impactful-resumes-and-cover-letters/)\n\n- [Cover Letter Draft](skills/cover-letter-draft/SKILL.md) assembles a short letter with a separate source map.\n- [Cover Letter Evidence Audit](skills/cover-letter-evidence-audit/SKILL.md) checks the role, employer and factual sentences extracted from the draft.",
+  "quick_start_heading": "Draft a cover letter and audit two flagged claims",
+  "quick_start": "Run from the repository root with Python 3.9 or newer.\n\n```sh\npython3 skills/cover-letter-draft/scripts/build_letter.py examples/letter-brief.json\npython3 skills/cover-letter-evidence-audit/scripts/audit_letter.py examples/letter-brief.json examples/draft-claims.json\n```\n\nThe [sample letter](examples/cover-letter.md) uses two approved facts. The [audit](examples/evidence-audit.md) flags a changed training count and an unsupported 25% escalation reduction.",
+  "installed_audit": "Copy [the approved brief](examples/letter-brief.json) and [the draft claim list](examples/draft-claims.json) to a working folder and open Claude Code there.\n\n> Use the cover-letter-draft skill with letter-brief.json. Return the complete Markdown draft and its evidence map.\n\n> Use the cover-letter-evidence-audit skill with letter-brief.json and draft-claims.json. Return the complete Markdown report.\n\nCompare with the [examples and recorded Claude Code responses](examples/README.md).",
+  "skills": [
+    {
+      "path": "skills/cover-letter-draft/SKILL.md",
+      "name": "Cover Letter Draft",
+      "ask": "Draft a cover letter for this job using my approved examples.",
+      "output": "Cover letter body and a separate map to the source of each candidate example."
+    },
+    {
+      "path": "skills/cover-letter-evidence-audit/SKILL.md",
+      "name": "Cover Letter Evidence Audit",
+      "ask": "Check the employer, role and factual claims in my draft.",
+      "output": "Markdown audit showing exact matches, changed wording and unknown evidence IDs."
+    }
+  ],
+  "exports": [
+    {
+      "task": "Draft the letter",
+      "report": "Approved job brief and candidate sentences as UTF-8 JSON with source locators",
+      "example": "examples/letter-brief.json"
+    },
+    {
+      "task": "Review a draft",
+      "report": "Draft target and extracted factual sentences as UTF-8 JSON",
+      "example": "examples/draft-claims.json"
+    },
+    {
+      "task": "Compare claim wording",
+      "report": "Source notes for the approved sentences",
+      "example": "examples/approved-notes.md"
+    }
+  ],
+  "export_note": "When starting from a letter file, provide its text to the skill and confirm the resulting sentence inventory before running the audit.",
+  "csv_workflow": "Run the draft from approved examples or inspect each factual sentence already present in an existing letter. Review every issue and compare the extracted sentence list with the full draft. Check the employer instructions before manually using the reviewed letter body.",
+  "connector_workflow": "Tau matches LinkedIn Easy Apply roles, fills forms and submits from your connected account. By default, you approve each application. Pro and Max offer optional Autopilot within plan limits and the rules you set. [Tau Easy Apply automation](https://get-tau.com/linkedin-easy-apply-automation)",
+  "connect_steps": "1. Choose a [Tau plan](https://get-tau.com/pricing) and connect your account in Tau.\n2. Provide your resume there to review matching LinkedIn Easy Apply jobs.\n3. Approve an application in Tau or configure Autopilot on an eligible plan.\n\nSee the [connection guide](connector/README.md) for the separate local and hosted workflows.",
+  "trust": "The Python scripts read supplied local files and make no network requests. Keep private candidate facts out of public issues and examples. **LinkedIn disallows software that automates site activity. Using Tau involves automation and carries a risk that LinkedIn may restrict your account.** [LinkedIn Help](https://www.linkedin.com/help/linkedin/answer/a1341543)",
+  "limits": "The auditor compares supplied claim strings with approved wording and requires a separate claim inventory. A literal match means the text agrees with the supplied brief. Check the actual source for accuracy and the complete letter for claims missed during extraction. Review employer-specific cover letter instructions independently.",
+  "faq": [
+    {
+      "question": "How do I write a cover letter for a specific job?",
+      "answer": "Confirm the title and employer from the posting, state why the role interests you and choose one or two examples you can substantiate."
+    },
+    {
+      "question": "What can I use as evidence in a cover letter?",
+      "answer": "Use candidate-approved sentences tied to source notes, work samples or resume lines. Confirm the scope, timeframe and result before including a number."
+    },
+    {
+      "question": "How can I check an AI-generated cover letter?",
+      "answer": "Extract every factual sentence and give each its approved evidence ID where available. Review unmatched sentences, changed quantities and employer or title mismatches against the original documents."
+    },
+    {
+      "question": "Should I include the evidence map with my cover letter?",
+      "answer": "Use the evidence map as a private review aid. Review the letter body and send it yourself according to the employer instructions."
+    },
+    {
+      "question": "How do the local skills fit with Tau?",
+      "answer": "Use the local tools for your cover letter. Tau separately applies through LinkedIn Easy Apply from your connected account. LinkedIn disallows site automation, so using Tau may lead to account restrictions. [Tau Easy Apply automation](https://get-tau.com/linkedin-easy-apply-automation)"
+    }
+  ],
+  "contributing": "Include a fictional brief and claim inventory, the command you ran, and expected and actual output. Read the [verification guide](tests/README.md).",
+  "related": [
+    {
+      "name": "Tau Tailor Resume to Job Description Skills",
+      "url": "https://github.com/ArsenOria/tau-tailor-resume-skills",
+      "why": "Review resume wording against an original resume."
+    },
+    {
+      "name": "Tau LinkedIn Easy Apply Skills",
+      "url": "https://github.com/ArsenOria/tau-linkedin-easy-apply-skills",
+      "why": "Organize candidate facts used for application forms."
+    },
+    {
+      "name": "Tau AI Job Match Skills",
+      "url": "https://github.com/ArsenOria/tau-ai-job-match-skills",
+      "why": "Compare role requirements against candidate priorities and evidence."
+    }
+  ]
+}

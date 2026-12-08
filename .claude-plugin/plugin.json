@@ -1,0 +1,10 @@
+{
+  "name": "tau-cover-letter",
+  "description": "Draft cover letters from approved facts and audit claims against the evidence.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Tau (Oria One Inc.)"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ArsenOria/tau-cover-letter-skills"
+}

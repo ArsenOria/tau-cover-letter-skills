@@ -1,0 +1,1 @@
+Use the tau-cover-letter:cover-letter-draft skill with letter-brief.json in the current folder. Activate the skill, then run its bundled build_letter.py once and return the complete Markdown output verbatim, without a code fence or introduction.

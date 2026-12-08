@@ -1,0 +1,8 @@
+{
+  "script": "skills/cover-letter-evidence-audit/scripts/audit_letter.py",
+  "args": [
+    "brief.json",
+    "draft.json"
+  ],
+  "expected": "expected.md"
+}

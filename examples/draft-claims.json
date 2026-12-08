@@ -1,0 +1,20 @@
+{
+  "job": {
+    "role": "Customer Operations Analyst",
+    "employer": "Harbor Signal Studio"
+  },
+  "claims": [
+    {
+      "sentence": "I built a weekly support dashboard for four teams.",
+      "evidence_id": "F1"
+    },
+    {
+      "sentence": "I documented the escalation handoff and trained twelve colleagues on it.",
+      "evidence_id": "F2"
+    },
+    {
+      "sentence": "I reduced escalations by 25%.",
+      "evidence_id": "F9"
+    }
+  ]
+}

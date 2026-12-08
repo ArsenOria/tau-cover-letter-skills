@@ -1,0 +1,7 @@
+{
+  "script": "skills/cover-letter-draft/scripts/build_letter.py",
+  "args": [
+    "brief.json"
+  ],
+  "expected": "expected.md"
+}

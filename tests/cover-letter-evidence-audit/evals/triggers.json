@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Check that my existing cover letter only uses the candidate facts I approved.",
+    "Review my drafted cover letter for changed numbers and unsupported results.",
+    "Audit the employer, job title and evidence for the claims in my letter."
+  ],
+  "should_not_trigger": [
+    "Write a fresh cover letter from my confirmed experience.",
+    "Score this job description against my work history.",
+    "Apply to this role with my LinkedIn account."
+  ]
+}

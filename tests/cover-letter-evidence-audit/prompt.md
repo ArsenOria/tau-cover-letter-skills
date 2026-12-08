@@ -1,0 +1,1 @@
+Use the tau-cover-letter:cover-letter-evidence-audit skill with letter-brief.json and draft-claims.json in the current folder. Activate the skill, then run its bundled audit_letter.py once and return the complete Markdown output verbatim, without a code fence or introduction.

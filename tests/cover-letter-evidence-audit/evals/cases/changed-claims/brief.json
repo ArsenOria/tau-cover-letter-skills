@@ -1,0 +1,20 @@
+{
+  "candidate": "Avery Quinn",
+  "job": {
+    "role": "Customer Operations Analyst",
+    "employer": "Harbor Signal Studio",
+    "focus": "support reporting and reliable handoffs"
+  },
+  "evidence": [
+    {
+      "id": "F1",
+      "sentence": "I built a weekly support dashboard for four teams.",
+      "source": "Candidate notes, project 1, reporting line"
+    },
+    {
+      "id": "F2",
+      "sentence": "I documented the escalation handoff and trained six colleagues on it.",
+      "source": "Candidate notes, project 2, training line"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "job": {
+    "role": "Operations Associate",
+    "employer": "Maple Pier Labs"
+  },
+  "claims": [
+    {
+      "sentence": "I reconciled inventory on Fridays.",
+      "evidence_id": "inventory"
+    },
+    {
+      "sentence": "I led the annual audit.",
+      "evidence_id": null
+    }
+  ]
+}

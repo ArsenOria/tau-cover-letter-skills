@@ -1,0 +1,15 @@
+{
+  "candidate": "Sam Ellis",
+  "job": {
+    "role": "Operations Assistant",
+    "employer": "Maple Pier Lab",
+    "focus": "stock checks"
+  },
+  "evidence": [
+    {
+      "id": "inventory",
+      "sentence": "I reconciled inventory on Fridays.",
+      "source": "Candidate notes, inventory rotation"
+    }
+  ]
+}

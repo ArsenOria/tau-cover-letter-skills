@@ -1,0 +1,12 @@
+{
+  "should_trigger": [
+    "Write a cover letter for this posting using these approved résumé facts.",
+    "Turn my two approved achievements into a short job-specific application letter.",
+    "Draft a cover letter and list the source of each example in a separate map."
+  ],
+  "should_not_trigger": [
+    "Rewrite the bullets in my résumé to match these qualifications.",
+    "Review the existing cover letter for unsupported metrics.",
+    "Send a LinkedIn message to the hiring manager."
+  ]
+}
